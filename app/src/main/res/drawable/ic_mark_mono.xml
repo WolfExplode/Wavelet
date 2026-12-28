@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same mark for themed icons, where only opacity counts. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Scaled so that round launcher masks leave the leaf's tip whole. -->
+    <group android:scaleX="0.2" android:scaleY="0.2" android:translateX="21.6" android:translateY="18.7">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M148,110 C143,118 141,128 141,140 V214 C134,210 125,207 115,207 C87,207 64,226 64,251 C64,273 82,289 107,289 C138,289 160,268 160,238 V158 C159,138 156,122 150,108z" />
+        <path android:fillColor="#A6FFFFFF" android:pathData="M148,110 C160,84 185,80 210,79 C232,78 248,73 260,64 C260,110 246,163 196,163 C183,163 171,161 161,158 C170,135 188,115 217,111 C190,107 168,121 158,143 C156,130 152,119 148,110z" />
+    </group>
+</vector>
